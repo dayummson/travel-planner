@@ -54,6 +54,7 @@ export default async function LandingPage() {
                                 "polygon(0 100%, 100% 100%, 100% 0, 0 100%)",
                         }}
                     />
+                    
                 </section>
 
                 {/* Features Section */}
